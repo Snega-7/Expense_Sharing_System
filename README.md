@@ -48,6 +48,39 @@ Expense_Sharing_System/
 
 ## 📊 5. Dataset Description
 
+### Sample Input and Output
+
+**Sample Input:**
+
+The system uses three CSV files:
+
+- `expenses.csv` – Contains five group expense records.
+- `payments.csv` – Contains completed and pending payments.
+- `refunds.csv` – Contains completed and pending refunds.
+
+**Sample Output:**
+
+| Description | Amount |
+|---|---:|
+| Gross Expenses | ₹6,000 |
+| Completed Refunds | ₹500 |
+| Pending Refunds | ₹100 |
+| Net Expenses | ₹5,500 |
+
+**Fair Contributions:**
+
+| Participant | Contribution |
+|---|---:|
+| Snega | ₹1,433.33 |
+| Priya | ₹2,033.33 |
+| Divya | ₹2,033.33 |
+
+**Settlement Recommendations:**
+
+- Divya pays Snega ₹833.33.
+- Priya pays Snega ₹333.33.
+
+The system also generates three charts to analyze category-wise expenses, expense distribution, and individual contributions.
 The project uses three CSV datasets.
 
 ### Expenses Dataset
