@@ -35,6 +35,7 @@ Expense_Sharing_System/
 │
 ├── main.py
 ├── README.md
+├── Expense_Sharing_Analysis.ipynb
 ├── requirements.txt
 │
 ├── data/
@@ -160,6 +161,18 @@ Completed refunds are deducted from the original expense before calculating fair
 
 ## 📈 9. Data Science and Visualization
 
+The project includes a separate Jupyter Notebook (`Expense_Sharing_Analysis.ipynb`) for Exploratory Data Analysis (EDA).
+
+The analysis covers:
+- Dataset inspection using Pandas.
+- Missing value and duplicate checks.
+- Statistical summary of expense amounts.
+- Category-wise and individual spending analysis.
+- Payment and refund status analysis.
+- Expense percentage calculations.
+- Data visualization using Matplotlib.
+- Identification of spending patterns and key insights.
+  
 The project uses Pandas for expense analysis and Matplotlib to generate three visualizations.
 
 ### Chart 1: Category-wise Expenses
