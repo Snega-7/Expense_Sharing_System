@@ -26,6 +26,7 @@ The Expense Sharing System simplifies the process of managing group expenses. It
 | Pandas | Data handling and analysis |
 | Matplotlib | Data visualization |
 | CSV | Dataset storage |
+| Jupyter Notebook |	Exploratory Data Analysis (EDA) |
 
 ## 📂 4. Project Structure
 
