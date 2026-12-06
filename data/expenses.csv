@@ -1,0 +1,7 @@
+
+expense_id,date,description,category,payer,amount,participants
+1,2026-12-01,Hotel,Travel,Snega,3000,Snega|Priya|Divya
+2,2026-12-02,Lunch,Food,Priya,900,Snega|Priya|Divya
+3,2026-12-03,Cab,Transport,Snega,600,Snega|Priya|Divya
+4,2026-12-04,Shopping,Personal,Divya,1200,Divya|Priya
+5,2026-12-05,Snacks,Food,Priya,300,Snega|Priya|Divya

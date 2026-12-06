@@ -1,0 +1,4 @@
+
+payment_id,date,from_user,to_user,amount,status
+1,2026-12-06,Priya,Snega,500,Completed
+2,2026-12-06,Divya,Snega,0,Pending
